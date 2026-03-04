@@ -1,0 +1,125 @@
+/* ============================= */
+/* Reset y base */
+/* ============================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background: #f7f7f8;
+  display: flex;
+  justify-content: center;
+  padding: 60px 20px;
+}
+
+/* ============================= */
+/* Contenedor principal */
+/* ============================= */
+.container {
+  background: white;
+  width: 100%;
+  max-width: 480px;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+/* ============================= */
+/* Título */
+/* ============================= */
+h1 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #111827;
+}
+
+/* ============================= */
+/* Formulario */
+/* ============================= */
+form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input {
+  flex: 1;
+  padding: 10px 14px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  font-size: 14px;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+input:focus {
+  border-color: #6366f1;
+}
+
+/* Botón principal */
+form button {
+  background: #6366f1;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+form button:hover {
+  background: #4f46e5;
+}
+
+/* ============================= */
+/* Buscador */
+/* ============================= */
+#search-input {
+  margin-bottom: 20px;
+}
+
+/* ============================= */
+/* Lista */
+/* ============================= */
+#task-list {
+  list-style: none;
+}
+
+#task-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 12px;
+  border-radius: 10px;
+  transition: 0.2s ease;
+}
+
+#task-list li:hover {
+  background: #f3f4f6;
+}
+
+/* Texto tarea */
+#task-list span {
+  font-size: 14px;
+  color: #374151;
+}
+
+/* Botón eliminar minimalista */
+#task-list button {
+  background: transparent;
+  color: #ef4444;
+  border: none;
+  font-size: 13px;
+  cursor: pointer;
+  opacity: 0;
+  transition: 0.2s ease;
+}
+
+#task-list li:hover button {
+  opacity: 1;
+}
